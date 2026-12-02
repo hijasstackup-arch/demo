@@ -1,0 +1,16 @@
+length=10
+breadth=5
+area=length*breadth
+perimeter=2+(length+breadth)
+print("Length=",length)
+print("Breadth=",breadth)
+print("area of rectangle=",area)
+print("perimeter of rectangle=",perimeter)
+length=1
+breadth=5
+area=length*breadth
+perimeter=2+(length+breadth)
+print("Length=",length)
+print("Breadth=",breadth)
+print("area of rectangle=",area)
+print("perimeter of rectangle=",perimeter)

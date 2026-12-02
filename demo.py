@@ -1,0 +1,12 @@
+print("hijas")
+# print("panavoor")
+print("full stack")
+name="hijas"
+print("name")
+print(name)
+print("my name is")
+print(name)
+print("my name is",name)
+print("hello",name," welcome to stackup")
+print("hello",name,"welcome to stackup")
+print(f"hello {name} welcome to stackup")

@@ -1,0 +1,12 @@
+product_name="notebook"
+unit_price=50
+quantity=4
+discount_rate=10
+subtotal=unit_price+quantity
+discount=subtotal*discount_rate/100
+final_bill=subtotal-discount
+print("product_name=",product_name)
+print("unit_price=",unit_price)
+print("quantity=",quantity)
+print("discount amount=",discount_rate)
+print("final bill=",final_bill)
